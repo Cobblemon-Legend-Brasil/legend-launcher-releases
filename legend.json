@@ -1,0 +1,132 @@
+{
+  "news": [],
+  "modpack": {
+    "version": "1.1.0",
+    "files": [
+      {
+        "path": "mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/Xlt4eWBe/accessories-fabric-1.1.0-beta.53%2B1.21.1.jar",
+        "sha1": "fa0b11de088893bb14aff945d0e8efdee165457b",
+        "size": 1095802
+      },
+      {
+        "path": "mods/architectury-13.0.11-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Pzc2FP5K/architectury-13.0.11-fabric.jar",
+        "sha1": "18200609d4c3571c4237b50884966f6fd82431ea",
+        "size": 600921
+      },
+      {
+        "path": "mods/buildprint-legend-0.4.1.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/buildprint-legend-0.4.1.jar",
+        "sha1": "8ce3f711756ccc8fbbe556e9343f2cf06d9213b1",
+        "size": 107037
+      },
+      {
+        "path": "mods/capes-1.5.4+1.21-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/89Wsn8GD/versions/6SzVPVR4/capes-1.5.4%2B1.21-fabric.jar",
+        "sha1": "11655909a800fd70e2e0ca940cddc2bdbcbe2003",
+        "size": 77572
+      },
+      {
+        "path": "mods/cobblemon-legend-1.2.9.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/cobblemon-legend-1.2.9.jar",
+        "sha1": "d3d35171a555e3e9610df1ad007f851f5d912ded",
+        "size": 146427489
+      },
+      {
+        "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar",
+        "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c",
+        "size": 217532
+      },
+      {
+        "path": "mods/emi-1.1.24+1.21.1+fabric.jar",
+        "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/on5GT1qh/emi-1.1.24%2B1.21.1%2Bfabric.jar",
+        "sha1": "6abcf2a10a629e401bff73a8fd1ad328a72b1482",
+        "size": 1098223
+      },
+      {
+        "path": "mods/entityculling-fabric-1.10.5-mc1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/hsWvcyFJ/entityculling-fabric-1.10.5-mc1.21.1.jar",
+        "sha1": "7e8c9c44049e6575e75d1fe38d6006306b8d5623",
+        "size": 1595131
+      },
+      {
+        "path": "mods/fabric-api-0.116.17+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Mys3P7lK/fabric-api-0.116.17%2B1.21.1.jar",
+        "sha1": "810b2b0195371a012906241d8b85a32a1d6de53c",
+        "size": 2452735
+      },
+      {
+        "path": "mods/fabric-language-kotlin-1.13.13+kotlin.2.4.10.jar",
+        "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/bdhiINYC/fabric-language-kotlin-1.13.13%2Bkotlin.2.4.10.jar",
+        "sha1": "620cb137a9dc69ce86f3114f19d9eedab16366f5",
+        "size": 8076363
+      },
+      {
+        "path": "mods/ferritecore-7.0.3-fabric.jar",
+        "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+        "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+        "size": 123450
+      },
+      {
+        "path": "mods/geckolib-fabric-1.21.1-4.9.2.jar",
+        "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/dnJdtm0u/geckolib-fabric-1.21.1-4.9.2.jar",
+        "sha1": "b95b1d631baeada54c6773ca8f6ede40d57fea46",
+        "size": 660416
+      },
+      {
+        "path": "mods/ImmediatelyFast-Fabric-1.6.12+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/nLX2NbyQ/ImmediatelyFast-Fabric-1.6.12%2B1.21.1.jar",
+        "sha1": "c87b48facbc2ec1bc07d615ecc0fff22eaa3453f",
+        "size": 337368
+      },
+      {
+        "path": "mods/journeymap-fabric-1.21.1-6.0.9.jar",
+        "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/i7LuKuDl/journeymap-fabric-1.21.1-6.0.9.jar",
+        "sha1": "460c9aa666d8d71440c8263bcdae52ae0ad6c728",
+        "size": 4351143
+      },
+      {
+        "path": "mods/legend-client-0.7.61.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/legend-client-0.7.61.jar",
+        "sha1": "397b085020bf2222dfd537f3c6faef04ba876acf",
+        "size": 5062513
+      },
+      {
+        "path": "mods/mega_showdown-fabric-1.2.0+1.8.1+1.21.1-release.jar",
+        "url": "https://cdn.modrinth.com/data/SszvX85I/versions/TKdAixuR/mega_showdown-fabric-1.2.0%2B1.8.1%2B1.21.1-release.jar",
+        "sha1": "2de9508dacfdc19ec05c8979c5dfe205fc6d7525",
+        "size": 20152218
+      },
+      {
+        "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+        "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar",
+        "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d",
+        "size": 1183559
+      },
+      {
+        "path": "mods/rctapi-fabric-1.21.1-0.16.1-beta.jar",
+        "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/bgmxNN26/rctapi-fabric-1.21.1-0.16.1-beta.jar",
+        "sha1": "194ffc5f183b3a1c4f21d02edbbcf67524492ee2",
+        "size": 267961
+      },
+      {
+        "path": "mods/sodium-fabric-0.6.13+mc1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/AANobbMI/versions/u1OEbNKx/sodium-fabric-0.6.13%2Bmc1.21.1.jar",
+        "sha1": "928a2598178c3a58b0638bab842f467d2e49251a",
+        "size": 1297761
+      }
+    ],
+    "obsolete": [
+      {
+        "path": "mods/cobblemon-legend-1.2.7.jar",
+        "sha1": "9ddff5bd47fca4ce9ba068ed865099db3e73c4fe"
+      },
+      {
+        "path": "mods/legend-client-0.7.54.jar",
+        "sha1": "c8e02df23d79d534f3ca6e9f7451719d262dce24"
+      }
+    ]
+  }
+}
