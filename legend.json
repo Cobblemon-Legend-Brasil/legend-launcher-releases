@@ -1,7 +1,7 @@
 {
   "news": [],
   "modpack": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "files": [
       {
         "path": "mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
@@ -28,10 +28,10 @@
         "size": 77572
       },
       {
-        "path": "mods/cobblemon-legend-1.2.9.jar",
-        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/cobblemon-legend-1.2.9.jar",
-        "sha1": "d3d35171a555e3e9610df1ad007f851f5d912ded",
-        "size": 146427489
+        "path": "mods/cobblemon-legend-1.2.10.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/cobblemon-legend-1.2.10.jar",
+        "sha1": "ac058f3bdfa43c3e208218dbc0563b8fa4d33185",
+        "size": 146429678
       },
       {
         "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -88,10 +88,10 @@
         "size": 4351143
       },
       {
-        "path": "mods/legend-client-0.7.61.jar",
-        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/legend-client-0.7.61.jar",
-        "sha1": "397b085020bf2222dfd537f3c6faef04ba876acf",
-        "size": 5062513
+        "path": "mods/legend-client-0.7.67.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/legend-client-0.7.67.jar",
+        "sha1": "548c16be8faa2b96da16317cf692551ab5504120",
+        "size": 8831339
       },
       {
         "path": "mods/mega_showdown-fabric-1.2.0+1.8.1+1.21.1-release.jar",
@@ -119,6 +119,14 @@
       }
     ],
     "obsolete": [
+      {
+        "path": "mods/cobblemon-legend-1.2.9.jar",
+        "sha1": "d3d35171a555e3e9610df1ad007f851f5d912ded"
+      },
+      {
+        "path": "mods/legend-client-0.7.61.jar",
+        "sha1": "397b085020bf2222dfd537f3c6faef04ba876acf"
+      },
       {
         "path": "mods/cobblemon-legend-1.2.7.jar",
         "sha1": "9ddff5bd47fca4ce9ba068ed865099db3e73c4fe"
