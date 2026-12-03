@@ -1,7 +1,7 @@
 {
   "news": [],
   "modpack": {
-    "version": "1.4.4",
+    "version": "1.4.5",
     "files": [
       {
         "path": "mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
@@ -88,10 +88,10 @@
         "size": 4351143
       },
       {
-        "path": "mods/legend-client-0.7.72.jar",
-        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/legend-client-0.7.72.jar",
-        "sha1": "62794f92edfb72371738838739fc0de46bb2ba53",
-        "size": 8860332
+        "path": "mods/legend-client-0.7.74.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/legend-client-0.7.74.jar",
+        "sha1": "27f0a419b4d474a9bc75a048062d8a749c9d4691",
+        "size": 8883399
       },
       {
         "path": "mods/owo-lib-0.12.15.4+1.21.jar",
@@ -113,6 +113,10 @@
       }
     ],
     "obsolete": [
+      {
+        "path": "mods/legend-client-0.7.72.jar",
+        "sha1": "62794f92edfb72371738838739fc0de46bb2ba53"
+      },
       {
         "path": "mods/legend-client-0.7.67.jar",
         "sha1": "548c16be8faa2b96da16317cf692551ab5504120"
