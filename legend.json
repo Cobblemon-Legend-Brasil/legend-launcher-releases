@@ -1,7 +1,7 @@
 {
   "news": [],
   "modpack": {
-    "version": "1.4.5",
+    "version": "1.4.6",
     "files": [
       {
         "path": "mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
@@ -28,10 +28,10 @@
         "size": 77572
       },
       {
-        "path": "mods/cobblemon-legend-1.2.29.jar",
-        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/cobblemon-legend-1.2.29.jar",
-        "sha1": "5fe68155957bd88457c8b032aab1c885fc7c8a0d",
-        "size": 166460996
+        "path": "mods/cobblemon-legend-1.2.31.jar",
+        "url": "https://github.com/Cobblemon-Legend-Brasil/legend-launcher-releases/releases/download/modpack/cobblemon-legend-1.2.31.jar",
+        "sha1": "28301ee7e594e4403315d8ea9913cac9641c47c7",
+        "size": 166468219
       },
       {
         "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -113,6 +113,10 @@
       }
     ],
     "obsolete": [
+      {
+        "path": "mods/cobblemon-legend-1.2.29.jar",
+        "sha1": "5fe68155957bd88457c8b032aab1c885fc7c8a0d"
+      },
       {
         "path": "mods/legend-client-0.7.72.jar",
         "sha1": "62794f92edfb72371738838739fc0de46bb2ba53"
